@@ -1,18 +1,40 @@
-# 💫 About Me:
-🔭 I’m currently working on Full Stack Development using MERN<br><br>🌱 I’m currently learning MERN Stack, API's, Redux, TailwindCSS<br><br>👯 I’m looking to collaborate on Open Source Projects to improve my skills<br><br>📫 How to reach me jayeshmehra345@gmail.com
+<div align="center">
 
+<!-- Header Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Jayesh%20Mehra&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%E2%80%A2%20Backend%20Systems%20%E2%80%A2%20Cloud%20Engineering&descAlignY=60&descSize=16" width="100%"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jayeshmehra471) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jayeshmehra344) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jayeshmehra345@gmail.com) 
+<!-- Animated Typing Subheader -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Final-Year+B.Tech+CSE+%40+SRMIST+(9.47+CGPA);4%C3%97+AWS+Certified+%7C+ServiceNow+CSA;Ex-Frontend+Developer+Intern+%40+BrainMint;Building+Explainable+AI+%26+Production+Cloud+Systems" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jayeshmehra344&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=jayeshmehra344&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jayeshmehra344&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
+
+<!-- Socials -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jayeshmehra344)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/jaym344/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jayeshmehra345@gmail.com)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=jayeshmehra344&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `~/whoami`
+
+```json
+{
+  "name": "Jayesh Mehra",
+  "location": "Chennai, India",
+  "education": {
+    "degree": "B.Tech in Computer Science & Engineering",
+    "institution": "SRM Institute of Science and Technology (2023–2027)",
+    "cgpa": "9.47 / 10.00"
+  },
+  "experience": "Frontend Developer Intern @ BrainMint (Jan 2025 – Jun 2025)",
+  "focus_areas": [
+    "Graph Neural Networks & Explainable AI",
+    "Full-Stack & Backend Systems (FastAPI, Flask, React, Next.js)",
+    "Cloud Infrastructure & CI/CD (AWS, Docker, Nginx, GitHub Actions)"
+  ],
+  "status": "Open to 6-month SWE / AI-ML Internships (2027)"
+}
